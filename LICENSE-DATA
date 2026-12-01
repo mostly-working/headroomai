@@ -1,0 +1,46 @@
+Data licence: scoped by source
+
+Applies to: data/resets.json, data/resets.csv, data/limits.json, data/limits.csv,
+data/models.json and data/metadata.json.
+
+1. Headroom's own contributions are offered under Creative Commons Attribution
+   4.0 International (CC BY 4.0): the selection of records, their merging and
+   de-duplication, Headroom's record IDs (id), vendor labels (vendor), reset
+   classification (class), date-precision flags (date_only, no_date), the
+   wording Headroom adds to generated model titles (title in data/models.json),
+   and Headroom's contributions to the compilation as a whole, including its
+   own metadata.
+
+     Summary:    https://creativecommons.org/licenses/by/4.0/
+     Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Credit: "Headroom (https://headroomai.dev)". The credit line to copy is in
+   README.md.
+
+2. Records from claude-resets.com are licensed CC BY 4.0 by claude-resets.com
+   (https://creativecommons.org/licenses/by/4.0/). Credit claude-resets.com when
+   you reuse them. Headroom has filtered and merged them with other sources.
+
+3. Records from the other trackers (claude-reset.com, codex-resets.com,
+   gemini-resets.com, agyresets.com and the SI Resets trackers
+   grok.si-resets.com, kimi-resets.com, glm-resets.com, qwen-resets.com,
+   musecode-resets.com) and from vendor posts and pages keep their sources'
+   terms. Source-supplied fields include scope and source dates and times
+   (at), including when lightly edited or converted to UTC. Source material
+   represented by url, notes_url, author and source, and source-supplied
+   product names and model names and identifiers, also keeps its source's
+   terms. For material from claude-resets.com, see section 2. Headroom grants
+   no licence on behalf of any source.
+
+Headroom makes no claim on the underlying facts (that a reset or limit change
+happened, when, for which product).
+
+The texts of posts and announcements are not included. The url field links to
+the original post when available. The text there belongs to its author.
+Product names are trademarks of their owners.
+
+The data is provided as is, without warranty of any kind. Records describe
+public announcements as Headroom observed them and may be late, missing or
+wrong; they are not official statements by any vendor.
+
+The code in scripts/ and .github/ is licensed separately. See LICENSE-CODE.

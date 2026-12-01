@@ -1,0 +1,217 @@
+{
+  "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+  "data": [
+    {
+      "at": "2026-11-20T18:38:40.000Z",
+      "author": "_mohansolo",
+      "date_only": false,
+      "id": 3541,
+      "url": "https://x.com/_mohansolo/status/2123848516581892181",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-11-09T12:00:00.000Z",
+      "author": "Alibaba Cloud Model Studio",
+      "date_only": false,
+      "id": 3587,
+      "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview",
+      "vendor": "qwen"
+    },
+    {
+      "at": "2026-11-03T21:06:58.000Z",
+      "author": "grok",
+      "date_only": false,
+      "id": 3567,
+      "url": "https://x.com/grok/status/2117725243292721429",
+      "vendor": "grok"
+    },
+    {
+      "at": "2026-09-15T21:59:36.000Z",
+      "author": "Answeror",
+      "date_only": false,
+      "id": 3596,
+      "url": "https://x.com/Answeror/status/2099981484291690773",
+      "vendor": "musecode"
+    },
+    {
+      "at": "2026-08-29T16:47:23.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 37,
+      "url": "https://x.com/ClaudeDevs/status/2093742321473065266",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-08-18T19:35:49.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 36,
+      "url": "https://x.com/ClaudeDevs/status/2089798442306711646",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-08-11T05:13:17.000Z",
+      "author": "zcode_ai",
+      "date_only": false,
+      "id": 3584,
+      "url": "https://x.com/zcode_ai/status/2087044662704185643",
+      "vendor": "glm"
+    },
+    {
+      "at": "2026-07-30T00:00:00.000Z",
+      "author": "Z.ai",
+      "date_only": true,
+      "id": 3586,
+      "url": "https://docs.z.ai/devpack/notice/usage-revision",
+      "vendor": "glm"
+    },
+    {
+      "at": "2026-07-18T16:04:15.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 35,
+      "url": "https://x.com/ClaudeDevs/status/2078511173759324328",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-06-28T20:39:20.000Z",
+      "author": "grok",
+      "date_only": false,
+      "id": 3575,
+      "url": "https://x.com/grok/status/2071332642780320163",
+      "vendor": "grok"
+    },
+    {
+      "at": "2026-05-28T16:59:09.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 26,
+      "url": "https://x.com/ClaudeDevs/status/2060043211129909732",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-05-22T04:30:38.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 3554,
+      "url": "https://x.com/googleaidevs/status/2057680511217393899",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-05-21T21:35:43.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 3556,
+      "url": "https://x.com/googleaidevs/status/2057576093775978755",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-05-13T19:07:51.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 24,
+      "url": "https://x.com/ClaudeDevs/status/2054639777685934564",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-05-06T16:36:21.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 23,
+      "url": "https://x.com/ClaudeDevs/status/2052064938840228237",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-04-15T00:00:00.000Z",
+      "author": "Qwen Code",
+      "date_only": true,
+      "id": 3590,
+      "url": "https://github.com/QwenLM/qwen-code/blob/main/docs/users/support/tos-privacy.md",
+      "vendor": "qwen"
+    },
+    {
+      "at": "2026-04-13T08:13:06.000Z",
+      "author": "Qwen Code",
+      "date_only": false,
+      "id": 3591,
+      "url": "https://github.com/QwenLM/qwen-code/issues/3203",
+      "vendor": "qwen"
+    },
+    {
+      "at": "2026-02-28T12:34:21.000Z",
+      "author": "Kimi_Moonshot",
+      "date_only": false,
+      "id": 3578,
+      "url": "https://x.com/Kimi_Moonshot/status/2027724048537632993",
+      "vendor": "kimi"
+    },
+    {
+      "at": "2025-09-24T16:02:34.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 3558,
+      "url": "https://x.com/googleaidevs/status/1970881553803972914",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-08-24T00:23:50.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 3559,
+      "url": "https://x.com/joshwoodward/status/1959411289622770125",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-08-14T02:39:36.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 3560,
+      "url": "https://x.com/OfficialLoganK/status/1955821580237594847",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-08-14T01:30:04.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 3561,
+      "url": "https://x.com/joshwoodward/status/1955804081437696046",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-06-04T18:03:50.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 3562,
+      "url": "https://x.com/joshwoodward/status/1930324630738456640",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-05-07T16:19:27.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 3563,
+      "url": "https://x.com/OfficialLoganK/status/1920151503349711061",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-05-07T16:07:25.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 3564,
+      "url": "https://x.com/googleaidevs/status/1920148473707450772",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-04-04T15:06:25.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 3565,
+      "url": "https://x.com/googleaidevs/status/1908174324088951115",
+      "vendor": "gemini"
+    }
+  ],
+  "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+  "source": "https://headroomai.dev/api/v1/limits"
+}

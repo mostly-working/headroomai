@@ -1,0 +1,88 @@
+{
+  "limits.csv": {
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "columns": [
+      "id",
+      "vendor",
+      "at",
+      "url",
+      "author",
+      "date_only"
+    ],
+    "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+    "source": "https://headroomai.dev/api/v1/limits"
+  },
+  "limits.json": {
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "columns": [
+      "id",
+      "vendor",
+      "at",
+      "url",
+      "author",
+      "date_only"
+    ],
+    "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+    "source": "https://headroomai.dev/api/v1/limits"
+  },
+  "models.json": {
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "columns": [
+      "id",
+      "vendor",
+      "at",
+      "title",
+      "url",
+      "product",
+      "version",
+      "model_id",
+      "notes_url",
+      "date_only",
+      "no_date"
+    ],
+    "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+    "source": "https://headroomai.dev/api/v1/news"
+  },
+  "resets.csv": {
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "columns": [
+      "id",
+      "vendor",
+      "at",
+      "class",
+      "scope",
+      "url",
+      "author",
+      "source",
+      "date_only"
+    ],
+    "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+    "source": "https://headroomai.dev/api/v1/resets"
+  },
+  "resets.json": {
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "columns": [
+      "id",
+      "vendor",
+      "at",
+      "class",
+      "scope",
+      "url",
+      "author",
+      "source",
+      "date_only"
+    ],
+    "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+    "source": "https://headroomai.dev/api/v1/resets"
+  }
+}
