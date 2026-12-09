@@ -1,6 +1,46 @@
 {
-  "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+  "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
   "data": [
+    {
+      "at": "2026-12-07T01:43:28.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 4388,
+      "url": "https://x.com/OfficialLoganK/status/2129753628911308925",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-12-04T22:52:17.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 4470,
+      "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-11-26T02:50:10.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4382,
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-11-23T17:45:33.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4381,
+      "url": "https://x.com/thsottiaux/status/2124922313019953319",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-11-23T04:18:45.000Z",
+      "author": "ZixuanLi_",
+      "date_only": false,
+      "id": 4389,
+      "url": "https://x.com/ZixuanLi_/status/2124719275864670681",
+      "vendor": "glm"
+    },
     {
       "at": "2026-11-20T18:38:40.000Z",
       "author": "_mohansolo",
@@ -8,6 +48,14 @@
       "id": 3541,
       "url": "https://x.com/_mohansolo/status/2123848516581892181",
       "vendor": "gemini"
+    },
+    {
+      "at": "2026-11-09T19:04:19.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 4363,
+      "url": "https://x.com/ClaudeDevs/status/2119868704544711108",
+      "vendor": "claude"
     },
     {
       "at": "2026-11-09T12:00:00.000Z",
@@ -18,6 +66,22 @@
       "vendor": "qwen"
     },
     {
+      "at": "2026-11-08T05:09:39.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4380,
+      "url": "https://x.com/thsottiaux/status/2119296267545419987",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-11-08T00:54:31.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4379,
+      "url": "https://x.com/thsottiaux/status/2119232059537514598",
+      "vendor": "codex"
+    },
+    {
       "at": "2026-11-03T21:06:58.000Z",
       "author": "grok",
       "date_only": false,
@@ -26,12 +90,100 @@
       "vendor": "grok"
     },
     {
-      "at": "2026-09-15T21:59:36.000Z",
+      "at": "2026-10-30T17:29:07.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4362,
+      "url": "https://x.com/claudeai/status/2116220869479428500",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-10-29T16:56:07.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4378,
+      "url": "https://x.com/thsottiaux/status/2115850175868727621",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-10-15T22:52:53.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4469,
+      "url": "https://x.com/antigravity/status/2110866531932316011",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-10-12T23:08:40.000Z",
+      "author": "SpaceXSI",
+      "date_only": false,
+      "id": 4485,
+      "url": "https://x.com/SpaceXSI/status/2109783339120906341",
+      "vendor": "grok"
+    },
+    {
+      "at": "2026-10-06T20:56:08.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4442,
+      "url": "https://x.com/thsottiaux/status/2107575657014468879",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-10-06T18:33:02.000Z",
+      "author": "OpenAIDevs",
+      "date_only": false,
+      "id": 4377,
+      "url": "https://x.com/OpenAIDevs/status/2107539647392096384",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-10-01T18:08:53.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4361,
+      "url": "https://x.com/claudeai/status/2105721630051692804",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-09-29T06:41:17.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4376,
+      "url": "https://x.com/thsottiaux/status/2104823812042940713",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-09-22T16:44:06.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 4419,
+      "url": "https://x.com/ClaudeDevs/status/2102438800836489554",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-09-15T21:46:38.000Z",
       "author": "Answeror",
       "date_only": false,
-      "id": 3596,
-      "url": "https://x.com/Answeror/status/2099981484291690773",
+      "id": 4487,
+      "url": "https://x.com/Answeror/status/2099978222578614684",
       "vendor": "musecode"
+    },
+    {
+      "at": "2026-09-03T14:57:29.000Z",
+      "author": "ZixuanLi_",
+      "date_only": false,
+      "id": 4477,
+      "url": "https://x.com/ZixuanLi_/status/2095526602079600842",
+      "vendor": "glm"
+    },
+    {
+      "at": "2026-08-31T10:08:37.000Z",
+      "author": "ZixuanLi_",
+      "date_only": false,
+      "id": 4476,
+      "url": "https://x.com/ZixuanLi_/status/2094366741782483059",
+      "vendor": "glm"
     },
     {
       "at": "2026-08-29T16:47:23.000Z",
@@ -42,6 +194,38 @@
       "vendor": "claude"
     },
     {
+      "at": "2026-08-25T15:44:36.000Z",
+      "author": "leerob",
+      "date_only": false,
+      "id": 4484,
+      "url": "https://x.com/leerob/status/2092276970226671789",
+      "vendor": "grok"
+    },
+    {
+      "at": "2026-08-25T01:16:43.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4375,
+      "url": "https://x.com/thsottiaux/status/2092058556707344708",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-08-20T20:43:36.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 4418,
+      "url": "https://x.com/ClaudeDevs/status/2090540275357606263",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-08-20T12:01:00.000Z",
+      "author": "ZixuanLi_",
+      "date_only": false,
+      "id": 4475,
+      "url": "https://x.com/ZixuanLi_/status/2090408757440192837",
+      "vendor": "glm"
+    },
+    {
       "at": "2026-08-18T19:35:49.000Z",
       "author": "ClaudeDevs",
       "date_only": false,
@@ -50,12 +234,28 @@
       "vendor": "claude"
     },
     {
+      "at": "2026-08-12T15:32:12.000Z",
+      "author": "SpaceXSI",
+      "date_only": false,
+      "id": 4390,
+      "url": "https://x.com/SpaceXSI/status/2087562804194902477",
+      "vendor": "grok"
+    },
+    {
       "at": "2026-08-11T05:13:17.000Z",
       "author": "zcode_ai",
       "date_only": false,
       "id": 3584,
       "url": "https://x.com/zcode_ai/status/2087044662704185643",
       "vendor": "glm"
+    },
+    {
+      "at": "2026-08-06T18:35:55.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4440,
+      "url": "https://x.com/OpenAI/status/2085434712429052386",
+      "vendor": "codex"
     },
     {
       "at": "2026-07-30T00:00:00.000Z",
@@ -74,12 +274,108 @@
       "vendor": "claude"
     },
     {
+      "at": "2026-07-18T02:14:43.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4359,
+      "url": "https://x.com/claudeai/status/2078302415804379218",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-07-16T00:33:15.000Z",
+      "author": "leerob",
+      "date_only": false,
+      "id": 4482,
+      "url": "https://x.com/leerob/status/2077552106014154846",
+      "vendor": "grok"
+    },
+    {
+      "at": "2026-07-13T02:33:19.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4374,
+      "url": "https://x.com/thsottiaux/status/2076495156757577895",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-07-12T17:02:05.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4358,
+      "url": "https://x.com/claudeai/status/2076351399999557669",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-07-07T16:07:53.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4417,
+      "url": "https://x.com/claudeai/status/2074525821755101458",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-07-02T23:02:48.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 4357,
+      "url": "https://x.com/ClaudeDevs/status/2072818299361263778",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-07-01T15:59:46.000Z",
+      "author": "Zai_org",
+      "date_only": false,
+      "id": 4473,
+      "url": "https://x.com/Zai_org/status/2072349453361557898",
+      "vendor": "glm"
+    },
+    {
       "at": "2026-06-28T20:39:20.000Z",
       "author": "grok",
       "date_only": false,
       "id": 3575,
       "url": "https://x.com/grok/status/2071332642780320163",
       "vendor": "grok"
+    },
+    {
+      "at": "2026-06-13T04:21:57.000Z",
+      "author": "Kimi_Moonshot",
+      "date_only": false,
+      "id": 4392,
+      "url": "https://x.com/Kimi_Moonshot/status/2065650860861043064",
+      "vendor": "kimi"
+    },
+    {
+      "at": "2026-06-05T22:01:15.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4416,
+      "url": "https://x.com/claudeai/status/2063018337567670285",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-05-29T01:29:24.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 4468,
+      "url": "https://x.com/joshwoodward/status/2060171618664710588",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-05-29T01:29:23.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 4466,
+      "url": "https://x.com/joshwoodward/status/2060171612276883806",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-05-29T01:29:23.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 4467,
+      "url": "https://x.com/joshwoodward/status/2060171614956949746",
+      "vendor": "gemini"
     },
     {
       "at": "2026-05-28T16:59:09.000Z",
@@ -90,11 +386,11 @@
       "vendor": "claude"
     },
     {
-      "at": "2026-05-22T04:30:38.000Z",
+      "at": "2026-05-22T04:25:36.000Z",
       "author": "googleaidevs",
       "date_only": false,
-      "id": 3554,
-      "url": "https://x.com/googleaidevs/status/2057680511217393899",
+      "id": 4463,
+      "url": "https://x.com/googleaidevs/status/2057679246085226965",
       "vendor": "gemini"
     },
     {
@@ -106,6 +402,14 @@
       "vendor": "gemini"
     },
     {
+      "at": "2026-05-18T19:40:56.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4413,
+      "url": "https://x.com/claudeai/status/2056460045756309820",
+      "vendor": "claude"
+    },
+    {
       "at": "2026-05-13T19:07:51.000Z",
       "author": "ClaudeDevs",
       "date_only": false,
@@ -114,11 +418,43 @@
       "vendor": "claude"
     },
     {
+      "at": "2026-05-13T17:10:08.000Z",
+      "author": "ClaudeDevs",
+      "date_only": false,
+      "id": 4408,
+      "url": "https://x.com/ClaudeDevs/status/2054610153929097600",
+      "vendor": "claude"
+    },
+    {
       "at": "2026-05-06T16:36:21.000Z",
       "author": "ClaudeDevs",
       "date_only": false,
       "id": 23,
       "url": "https://x.com/ClaudeDevs/status/2052064938840228237",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-04-27T15:20:10.000Z",
+      "author": "Zai_org",
+      "date_only": false,
+      "id": 4472,
+      "url": "https://x.com/Zai_org/status/2048784274523148750",
+      "vendor": "glm"
+    },
+    {
+      "at": "2026-04-20T21:34:34.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 4460,
+      "url": "https://x.com/googleaidevs/status/2046341779545571754",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-04-16T18:06:46.000Z",
+      "author": "bcherny",
+      "date_only": false,
+      "id": 4404,
+      "url": "https://x.com/bcherny/status/2044839936235553167",
       "vendor": "claude"
     },
     {
@@ -138,12 +474,228 @@
       "vendor": "qwen"
     },
     {
+      "at": "2026-04-09T17:52:14.000Z",
+      "author": "thsottiaux",
+      "date_only": false,
+      "id": 4373,
+      "url": "https://x.com/thsottiaux/status/2042299561247670325",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-04-09T17:36:51.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4439,
+      "url": "https://x.com/OpenAI/status/2042295690382995789",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-04-09T17:36:50.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4438,
+      "url": "https://x.com/OpenAI/status/2042295688323875316",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-03-26T19:45:23.000Z",
+      "author": "trq212",
+      "date_only": false,
+      "id": 4402,
+      "url": "https://x.com/trq212/status/2037254607001559305",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-03-16T16:53:46.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 4459,
+      "url": "https://x.com/OfficialLoganK/status/2033587540419019127",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-03-15T17:28:46.000Z",
+      "author": "Zai_org",
+      "date_only": false,
+      "id": 4471,
+      "url": "https://x.com/Zai_org/status/2033233961669783600",
+      "vendor": "glm"
+    },
+    {
+      "at": "2026-03-14T20:06:32.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4354,
+      "url": "https://x.com/claudeai/status/2032911276226257206",
+      "vendor": "claude"
+    },
+    {
+      "at": "2026-03-11T20:53:07.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4458,
+      "url": "https://x.com/antigravity/status/2031835833716625883",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-03-04T22:01:58.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4457,
+      "url": "https://x.com/antigravity/status/2029316448351625692",
+      "vendor": "gemini"
+    },
+    {
       "at": "2026-02-28T12:34:21.000Z",
       "author": "Kimi_Moonshot",
       "date_only": false,
       "id": 3578,
       "url": "https://x.com/Kimi_Moonshot/status/2027724048537632993",
       "vendor": "kimi"
+    },
+    {
+      "at": "2026-02-02T18:06:34.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4436,
+      "url": "https://x.com/OpenAI/status/2018385568992752059",
+      "vendor": "codex"
+    },
+    {
+      "at": "2026-01-29T16:56:45.000Z",
+      "author": "Kimi_Moonshot",
+      "date_only": false,
+      "id": 4391,
+      "url": "https://x.com/Kimi_Moonshot/status/2016918450992812443",
+      "vendor": "kimi"
+    },
+    {
+      "at": "2026-01-23T05:12:41.000Z",
+      "author": "joshwoodward",
+      "date_only": false,
+      "id": 4456,
+      "url": "https://x.com/joshwoodward/status/2014566936479437173",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2026-01-09T06:57:27.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4455,
+      "url": "https://x.com/antigravity/status/2009519871332372651",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-12-29T15:28:06.000Z",
+      "author": "_mohansolo",
+      "date_only": false,
+      "id": 4383,
+      "url": "https://x.com/_mohansolo/status/2005662114791444843",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-12-25T12:51:22.000Z",
+      "author": "gdb",
+      "date_only": false,
+      "id": 4435,
+      "url": "https://x.com/gdb/status/2004173119255355895",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-12-24T20:00:31.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4353,
+      "url": "https://x.com/claudeai/status/2003918730833608902",
+      "vendor": "claude"
+    },
+    {
+      "at": "2025-12-05T01:33:51.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4453,
+      "url": "https://x.com/antigravity/status/1996754861149602053",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-12-05T01:33:51.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4454,
+      "url": "https://x.com/antigravity/status/1996754862953103483",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-11-28T10:30:29.000Z",
+      "author": "Kimi_Moonshot",
+      "date_only": false,
+      "id": 4486,
+      "url": "https://x.com/Kimi_Moonshot/status/1994353194420547837",
+      "vendor": "kimi"
+    },
+    {
+      "at": "2025-11-27T18:34:32.000Z",
+      "author": "antigravity",
+      "date_only": false,
+      "id": 4452,
+      "url": "https://x.com/antigravity/status/1994112621063307611",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-11-24T20:01:14.000Z",
+      "author": "trq212",
+      "date_only": false,
+      "id": 4396,
+      "url": "https://x.com/trq212/status/1993047274927407147",
+      "vendor": "claude"
+    },
+    {
+      "at": "2025-11-24T18:06:21.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4434,
+      "url": "https://x.com/OpenAI/status/1993018365397680263",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-11-21T00:34:54.000Z",
+      "author": "embirico",
+      "date_only": false,
+      "id": 4368,
+      "url": "https://x.com/embirico/status/1991666595241030016",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-11-07T18:22:06.000Z",
+      "author": "OpenAIDevs",
+      "date_only": false,
+      "id": 4367,
+      "url": "https://x.com/OpenAIDevs/status/1986861734619947305",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-10-30T17:59:19.000Z",
+      "author": "OpenAIDevs",
+      "date_only": false,
+      "id": 4366,
+      "url": "https://x.com/OpenAIDevs/status/1983956900602581254",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-10-15T17:02:46.000Z",
+      "author": "OpenAIDevs",
+      "date_only": false,
+      "id": 4432,
+      "url": "https://x.com/OpenAIDevs/status/1978506848958398903",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-09-29T18:39:25.000Z",
+      "author": "claudeai",
+      "date_only": false,
+      "id": 4352,
+      "url": "https://x.com/claudeai/status/1972732967689879962",
+      "vendor": "claude"
     },
     {
       "at": "2025-09-24T16:02:34.000Z",
@@ -154,28 +706,140 @@
       "vendor": "gemini"
     },
     {
-      "at": "2025-08-24T00:23:50.000Z",
+      "at": "2025-09-14T19:47:53.000Z",
       "author": "joshwoodward",
       "date_only": false,
-      "id": 3559,
-      "url": "https://x.com/joshwoodward/status/1959411289622770125",
+      "id": 4450,
+      "url": "https://x.com/joshwoodward/status/1967314380720349687",
       "vendor": "gemini"
     },
     {
-      "at": "2025-08-14T02:39:36.000Z",
-      "author": "OfficialLoganK",
+      "at": "2025-09-12T21:12:18.000Z",
+      "author": "OpenAIDevs",
       "date_only": false,
-      "id": 3560,
-      "url": "https://x.com/OfficialLoganK/status/1955821580237594847",
+      "id": 4365,
+      "url": "https://x.com/OpenAIDevs/status/1966610846559134140",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-24T00:12:15.000Z",
+      "author": "GeminiApp",
+      "date_only": false,
+      "id": 4447,
+      "url": "https://x.com/GeminiApp/status/1959408375869190466",
       "vendor": "gemini"
     },
     {
-      "at": "2025-08-14T01:30:04.000Z",
+      "at": "2025-08-23T00:59:45.000Z",
+      "author": "embirico",
+      "date_only": false,
+      "id": 4431,
+      "url": "https://x.com/embirico/status/1959057942445269141",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-18T16:50:10.000Z",
       "author": "joshwoodward",
       "date_only": false,
-      "id": 3561,
-      "url": "https://x.com/joshwoodward/status/1955804081437696046",
+      "id": 4446,
+      "url": "https://x.com/joshwoodward/status/1957485182937882827",
       "vendor": "gemini"
+    },
+    {
+      "at": "2025-08-14T15:00:16.000Z",
+      "author": "GeminiApp",
+      "date_only": false,
+      "id": 4445,
+      "url": "https://x.com/GeminiApp/status/1956007972015943826",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-08-12T23:57:48.000Z",
+      "author": "embirico",
+      "date_only": false,
+      "id": 4430,
+      "url": "https://x.com/embirico/status/1955418473708056977",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-12T01:20:55.000Z",
+      "author": "sama",
+      "date_only": false,
+      "id": 4429,
+      "url": "https://x.com/sama/status/1955077002945585333",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-10T17:56:56.000Z",
+      "author": "sama",
+      "date_only": false,
+      "id": 4428,
+      "url": "https://x.com/sama/status/1954602880952115603",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-10T16:00:00.000Z",
+      "author": "SpaceXSI",
+      "date_only": false,
+      "id": 4480,
+      "url": "https://x.com/SpaceXSI/status/1954573454214418820",
+      "vendor": "grok"
+    },
+    {
+      "at": "2025-08-09T06:33:50.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4425,
+      "url": "https://x.com/OpenAI/status/1954068588014580072",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-09T00:45:56.000Z",
+      "author": "embirico",
+      "date_only": false,
+      "id": 4426,
+      "url": "https://x.com/embirico/status/1953981033122345342",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-08-03T10:36:26.000Z",
+      "author": "elonmusk",
+      "date_only": false,
+      "id": 4479,
+      "url": "https://x.com/elonmusk/status/1951955313319657541",
+      "vendor": "grok"
+    },
+    {
+      "at": "2025-07-28T18:23:25.000Z",
+      "author": "AnthropicAI",
+      "date_only": false,
+      "id": 4351,
+      "url": "https://x.com/AnthropicAI/status/1949898502688903593",
+      "vendor": "claude"
+    },
+    {
+      "at": "2025-07-24T17:56:52.000Z",
+      "author": "alexalbert__",
+      "date_only": false,
+      "id": 4395,
+      "url": "https://x.com/alexalbert__/status/1948442271969673469",
+      "vendor": "claude"
+    },
+    {
+      "at": "2025-07-17T18:00:01.000Z",
+      "author": "alexalbert__",
+      "date_only": false,
+      "id": 4393,
+      "url": "https://x.com/alexalbert__/status/1945906349168357573",
+      "vendor": "claude"
+    },
+    {
+      "at": "2025-07-15T22:00:53.000Z",
+      "author": "SpaceXSI",
+      "date_only": false,
+      "id": 4478,
+      "url": "https://x.com/SpaceXSI/status/1945242190864699825",
+      "vendor": "grok"
     },
     {
       "at": "2025-06-04T18:03:50.000Z",
@@ -186,12 +850,12 @@
       "vendor": "gemini"
     },
     {
-      "at": "2025-05-07T16:19:27.000Z",
-      "author": "OfficialLoganK",
+      "at": "2025-06-03T17:42:07.000Z",
+      "author": "OpenAIDevs",
       "date_only": false,
-      "id": 3563,
-      "url": "https://x.com/OfficialLoganK/status/1920151503349711061",
-      "vendor": "gemini"
+      "id": 4364,
+      "url": "https://x.com/OpenAIDevs/status/1929956778105811071",
+      "vendor": "codex"
     },
     {
       "at": "2025-05-07T16:07:25.000Z",
@@ -199,6 +863,38 @@
       "date_only": false,
       "id": 3564,
       "url": "https://x.com/googleaidevs/status/1920148473707450772",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-04-24T20:39:43.000Z",
+      "author": "OpenAI",
+      "date_only": false,
+      "id": 4424,
+      "url": "https://x.com/OpenAI/status/1915505959931437178",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-04-23T19:05:14.000Z",
+      "author": "OfficialLoganK",
+      "date_only": false,
+      "id": 4444,
+      "url": "https://x.com/OfficialLoganK/status/1915119791506915812",
+      "vendor": "gemini"
+    },
+    {
+      "at": "2025-04-23T17:40:18.000Z",
+      "author": "sama",
+      "date_only": false,
+      "id": 4423,
+      "url": "https://x.com/sama/status/1915098418504241469",
+      "vendor": "codex"
+    },
+    {
+      "at": "2025-04-09T22:02:56.000Z",
+      "author": "googleaidevs",
+      "date_only": false,
+      "id": 4443,
+      "url": "https://x.com/googleaidevs/status/1910091084082073740",
       "vendor": "gemini"
     },
     {

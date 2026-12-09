@@ -1,6 +1,6 @@
 {
   "limits.csv": {
-    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
     "columns": [
       "id",
       "vendor",
@@ -15,7 +15,7 @@
     "source": "https://headroomai.dev/api/v1/limits"
   },
   "limits.json": {
-    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
     "columns": [
       "id",
       "vendor",
@@ -30,7 +30,7 @@
     "source": "https://headroomai.dev/api/v1/limits"
   },
   "models.json": {
-    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
     "columns": [
       "id",
       "vendor",
@@ -50,7 +50,7 @@
     "source": "https://headroomai.dev/api/v1/news"
   },
   "resets.csv": {
-    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
     "columns": [
       "id",
       "vendor",
@@ -68,7 +68,7 @@
     "source": "https://headroomai.dev/api/v1/resets"
   },
   "resets.json": {
-    "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors.",
+    "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors.",
     "columns": [
       "id",
       "vendor",
