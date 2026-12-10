@@ -73,7 +73,7 @@
       "class": "banked",
       "date_only": false,
       "id": 3517,
-      "scope": null,
+      "scope": "ChatGPT Business teams",
       "source": null,
       "url": "https://x.com/thsottiaux/status/2125299248782778588",
       "vendor": "codex"
@@ -579,7 +579,7 @@
       "class": "banked",
       "date_only": false,
       "id": 5,
-      "scope": null,
+      "scope": "paid plans",
       "source": null,
       "url": "https://x.com/thsottiaux/status/2095651088502591861",
       "vendor": "codex"
@@ -928,10 +928,10 @@
     {
       "at": "2026-07-12T21:28:59.000Z",
       "author": "thsottiaux",
-      "class": "regular",
+      "class": "banked",
       "date_only": false,
       "id": 71,
-      "scope": null,
+      "scope": "500k users of ChatGPT Work and Codex",
       "source": null,
       "url": "https://x.com/thsottiaux/status/2076418567143408112",
       "vendor": "codex"
@@ -1162,7 +1162,7 @@
       "class": "regular",
       "date_only": false,
       "id": 3552,
-      "scope": "all plans, paid and free",
+      "scope": "all paid plans",
       "source": null,
       "url": "https://x.com/_mohansolo/status/2058740603563966758",
       "vendor": "gemini"
@@ -1371,7 +1371,7 @@
       "class": "regular",
       "date_only": false,
       "id": 50,
-      "scope": null,
+      "scope": "Plus and Pro",
       "source": null,
       "url": "https://x.com/thsottiaux/status/2030474136024400173",
       "vendor": "codex"
@@ -1382,7 +1382,7 @@
       "class": "regular",
       "date_only": false,
       "id": 49,
-      "scope": null,
+      "scope": "Plus and Pro",
       "source": null,
       "url": "https://x.com/thsottiaux/status/2029308599835738218",
       "vendor": "codex"
