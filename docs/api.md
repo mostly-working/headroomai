@@ -10,7 +10,7 @@ All endpoints answer `GET` and `HEAD` only. CORS is enabled.
 - Every response has an `ETag`. Send it back as `If-None-Match` and you get `304 Not Modified` with no body.
 - Too many requests from one address return `429` with `Retry-After: 60`.
 - Within v1 changes are additive: new fields and endpoints may appear, so ignore fields you do not know. A breaking change ships as `/api/v2`, and v1 stays available for at least 90 days after that.
-- Please credit the data with the credit line in the [README](../README.md#open-data) (also in [ATTRIBUTION.md](../ATTRIBUTION.md)): it names Headroom, links <https://headroomai.dev>, and keeps the tracker credits and the claude-resets.com CC BY 4.0 notice.
+- Please credit the data with the credit line in the [README](../README.md#open-data) (also in [ATTRIBUTION.md](../ATTRIBUTION.md)): it names Headroom, links <https://headroomai.dev>.
 
 ## Endpoints
 
@@ -21,7 +21,7 @@ All endpoints answer `GET` and `HEAD` only. CORS is enabled.
 | GET | `/api/v1/status` | Per vendor: last reset, recent resets (up to five), stats, next reset, freshness | 60 s |
 | GET | `/api/v1/resets` | Full reset history, all vendors, newest first | 60 s |
 | GET | `/api/v1/news` | News, model launches and releases, newest first | 60 s |
-| GET | `/api/v1/limits` | Permanent limit changes, newest first | 60 s |
+| GET | `/api/v1/limits` | Limit changes, newest first | 60 s |
 | GET | `/feeds/all.atom` | Atom feed of resets, limit changes, models and announcements | 900 s |
 | GET | `/feeds/all.rss` | The same feed as RSS 2.0 | 900 s |
 | GET | `/badge/{vendor}.json` | Shields.io endpoint badge for one vendor | 300 s |
@@ -35,19 +35,19 @@ Vendor ids: `claude`, `codex`, `gemini`, `grok`, `kimi`, `glm`, `qwen`, `musecod
 JSON endpoints under `/api/v1/` (except `openapi.json`) return one envelope:
 
 ```json
-{"api_version": "1", "generated_at": "2026-11-30T04:21:52.501Z", "data": [], "attribution": "Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Quoted post text belongs to its authors."}
+{"api_version": "1", "generated_at": "2026-11-30T04:21:52.501Z", "data": [], "attribution": "Compiled by Headroom (https://headroomai.dev) from official posts by AI vendors and their staff, and the vendors' own pages. Quoted post text belongs to its authors."}
 ```
 
-Times are UTC, ISO 8601. The endpoint examples below are trimmed.
+Times are UTC, ISO 8601. The examples below are trimmed. The envelope reproduces the live API’s attribution text. For source details, use the individual record’s URL. The site’s limit-change archive also labels secondary reporting. For reuse, see the repository's [credit line](../ATTRIBUTION.md).
 
 ## GET /api/v1/vendors
 
-`data` is an array of vendors: `id`, `name`, `maker`, `order` (display order), `mark` (two-letter monogram), `categories` (any of `reset`, `limit`, `model`, `news`, `release`), `credits` (`name`, `url` of the source trackers).
+`data` is an array of vendors: `id`, `name`, `maker`, `order` (display order), `mark` (two-letter monogram), `categories` (any of `reset`, `limit`, `model`, `news`, `release`), `credits` (an empty list at last check).
 
 ```json
 {"id": "codex", "name": "Codex", "maker": "OpenAI", "order": 2, "mark": "CX",
  "categories": ["reset", "limit", "model", "news", "release"],
- "credits": [{"name": "codex-resets.com", "url": "https://codex-resets.com"}]}
+ "credits": []}
 ```
 
 ## GET /api/v1/status
@@ -80,7 +80,7 @@ Times are UTC, ISO 8601. The endpoint examples below are trimmed.
  "freshness": {"state": "fresh", "checked_at": "2026-11-30T19:36:42.586Z", "stale_after_minutes": 30}}
 ```
 
-"Delayed" (`stale`) means the tracker's own heartbeat is old: the numbers stay, but later resets may be missing until the check succeeds again.
+"Delayed" (`stale`) means the last check is old: the numbers stay, but later resets may be missing until the check succeeds again.
 
 ## GET /api/v1/resets
 
@@ -90,13 +90,12 @@ Returns the full confirmed reset history for all vendors, newest first. Each ite
 | --- | --- | --- |
 | `id` | integer | Stable event id |
 | `vendor` | string | Vendor id |
-| `at` | string | When the reset happened (UTC, ISO 8601) |
+| `at` | string | API timestamp (UTC, ISO 8601). It can reflect publication time and may differ from when the reset took effect. |
 | `class` | string | `regular` or `banked` |
 | `scope` | string or null | Who it applied to, for example plan names |
 | `text` | string or null | Announcement text, plain text |
-| `url` | string or null | Link to the announcement; only http(s) links are published |
-| `author` | string or null | Public account that posted the announcement |
-| `source` | string or null | Where the record came from |
+| `url` | string or null | HTTP(S) link to the available source for the announcement |
+| `author` | string or null | Public account or organization credited with the announcement |
 | `date_only` | boolean, optional | Present when the source gives a day, not a time: use the day of `at` only |
 
 Example, with the announcement text omitted.
@@ -104,7 +103,7 @@ Example, with the announcement text omitted.
 ```json
 {"id": 3521, "vendor": "codex", "at": "2026-11-26T07:26:16.000Z", "class": "banked", "scope": null,
  "url": "https://x.com/thsottiaux/status/2125853628250599730",
- "author": "thsottiaux", "source": "S2", "date_only": false}
+ "author": "thsottiaux", "date_only": false}
 ```
 
 The repository's [reset export](../data/resets.json) includes record metadata and source links. See [LICENSE-DATA](../LICENSE-DATA) for the export's licence terms by source.
@@ -132,7 +131,7 @@ The repository's [reset export](../data/resets.json) includes record metadata an
 
 ## GET /api/v1/limits
 
-Permanent limit changes (as opposed to one-off resets). Fields include `id`, `vendor`, `at`, `text`, `url`, `author` and `date_only`.
+Usage-limit changes. Fields include `id`, `vendor`, `at`, `text`, `url`, `author` and `date_only`.
 
 ```json
 {"id": 3587, "vendor": "qwen", "at": "2026-11-09T12:00:00.000Z",
@@ -147,7 +146,7 @@ Permanent limit changes (as opposed to one-off resets). Fields include `id`, `ve
 
 ## Feeds
 
-`/feeds/all.atom` and `/feeds/all.rss` carry all event types. Cache 900 s. In Slack: `/feed subscribe https://headroomai.dev/feeds/all.atom`. Zapier, IFTTT and n8n can use their RSS trigger.
+`/feeds/all.atom` and `/feeds/all.rss` carry all event types. Per tool: `/feeds/<vendor>.atom` and `/feeds/<vendor>.rss` (for example `/feeds/claude.atom`). Per topic: `/feeds/resets.rss`, `/feeds/limits.rss`, `/feeds/news.rss`. Cache 900 s. In Slack: `/feed subscribe https://headroomai.dev/feeds/all.atom`. Zapier, IFTTT and n8n can use their RSS trigger.
 
 ## Badges
 

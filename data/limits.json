@@ -906,8 +906,8 @@
       "vendor": "gemini"
     }
   ],
-  "license": "CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.",
+  "license": "CC BY 4.0 for Headroom's own contributions; other records keep their sources' terms. See LICENSE-DATA.",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "notice": "Post and announcement texts are not included; their authors own them. Each row links to the original post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.",
+  "notice": "Post and announcement texts are omitted. When present, `url` links to the available source. The API supplies `attribution`. See README.md for the reuse credit line.",
   "source": "https://headroomai.dev/api/v1/limits"
 }

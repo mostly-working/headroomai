@@ -5,27 +5,18 @@
 The same line as in the [README](README.md#open-data):
 
 ```text
-Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Data from SI Resets (https://si-resets.com). Data from Claude Code Resets (https://claude-reset.com).
+Compiled by Headroom (https://headroomai.dev) from public announcements and other linked sources.
 ```
 
-When you reuse the data, keep the credit to Headroom and to the source trackers, link the licence, and say if you changed the data.
+When you reuse the data, keep the credit to Headroom, link the licence, and say if you changed the data.
 
-Headroom's own contributions are licensed under CC BY 4.0. Records from claude-resets.com are licensed under CC BY 4.0 by claude-resets.com. Records from other trackers and vendor posts retain their sources' terms. See [LICENSE-DATA](LICENSE-DATA).
+Headroom's own contributions are licensed under CC BY 4.0. Records from vendor posts retain their sources' terms. See [LICENSE-DATA](LICENSE-DATA).
 
 The `attribution` field in the JSON files and in `data/metadata.json` is copied from the API as it was at export time. It is not the line to copy; the line above is.
 
 ## Sources
 
-Headroom filters and merges records from these public trackers. Headroom credits the trackers and links to their sites.
-
-- [claude-resets.com](https://claude-resets.com) supplies Claude and Codex records (`S3`). Its catalog is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit claude-resets.com when you reuse those records.
-- [Claude Code Resets](https://claude-reset.com) supplies Claude records. Its [API documentation](https://claude-reset.com/api/docs) asks users to credit it with the wording “Data from Claude Code Resets” and link the tracker name to its home page. No licence published.
-- [codex-resets.com](https://codex-resets.com): Codex. No licence for its data published.
-- [gemini-resets.com](https://gemini-resets.com): Gemini, with [agyresets.com](https://agyresets.com) as a fallback. No licence published.
-- [grok.si-resets.com](https://grok.si-resets.com), [kimi-resets.com](https://kimi-resets.com), [glm-resets.com](https://glm-resets.com), [qwen-resets.com](https://qwen-resets.com) and [musecode-resets.com](https://musecode-resets.com): Grok, Kimi, GLM, Qwen and Muse Code. No licence published.
-- Data from [SI Resets](https://si-resets.com).
-
-"No licence published" reflects a check of each tracker on 2026-11-30.
+Headroom compiles public announcements and plan information. A record’s URL identifies the available source. The site’s limit-change archive labels secondary sources, including press or forum reports.
 
 Vendor sources:
 
@@ -36,4 +27,4 @@ The current list is on <https://headroomai.dev/about>.
 
 ## Post texts
 
-The texts of posts and announcements are not included in this dataset. Each record links to the original post in `url`; the text there belongs to its author. The `author` field holds the public account that posted the announcement (the X handle for posts on X, otherwise the publisher's name). Model titles in `models.json` are Headroom's own (`<model name> is out`); vendor headlines are left out (`title` is `null`).
+The texts of posts and announcements are omitted from the dataset. The `url` field points to the available source, which may reproduce the vendor's announcement. The `author` field identifies the account or organization credited with the announcement. Model titles in `models.json` use Headroom's own wording (`<model name> is out`). The export sets `title` to `null` when the title comes from the vendor.

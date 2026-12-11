@@ -7,11 +7,11 @@ When `DATA_AUTOCOMMIT` is enabled, a GitHub Actions workflow refreshes the files
 | File | Source endpoint | Rows |
 | --- | --- | --- |
 | `resets.json`, `resets.csv` | `/api/v1/resets` | full confirmed reset history, newest first |
-| `limits.json`, `limits.csv` | `/api/v1/limits` | permanent limit changes |
+| `limits.json`, `limits.csv` | `/api/v1/limits` | usage-limit changes |
 | `models.json` | `/api/v1/news`, items with `category` = `model` | new model launches |
 | `metadata.json` | all of the above | per file: source endpoint, API attribution, licence, columns |
 
-No free text from posts or announcements is exported (the API's `text` field and vendor headlines). The post authors own those texts; follow `url` to read the original.
+The export omits post text and vendor headlines. Use `url` to read the available source, which may be a vendor announcement, a vendor page or a report quoting the announcement.
 
 ## Conventions
 
@@ -30,32 +30,14 @@ No free text from posts or announcements is exported (the API's `text` field and
 | --- | --- | --- |
 | `id` | integer | Event id |
 | `vendor` | string | Vendor id |
-| `at` | string | When the reset happened (UTC) |
+| `at` | string | Timestamp supplied by the API (UTC). It can be the announcement time, which may differ from when the reset took effect. |
 | `class` | string | `regular` or `banked` (a reset the user applies later, until a stated date) |
 | `scope` | string or null | Source-supplied description of who the reset applied to, with minor wording changes |
-| `url` | string or null | Link to the official post |
-| `author` | string or null | The public account that posted the announcement, typically an X handle or a publisher name |
-| `source` | string or null | Origin of the record, from `/api/v1/resets` |
+| `url` | string or null | Link to the available source |
+| `author` | string or null | Public account or organization credited with the announcement. This can differ from the publisher at `url`. |
 | `date_only` | boolean or null | The source gives a day, not a time |
 
-`author`, `source` and `date_only` are exported when supplied by the endpoint.
-
-### Reset source codes
-
-The current export contains these row-level `source` codes. The top-level `source` in each JSON export is the API endpoint URL.
-
-| Code | Tracker | Vendor |
-| --- | --- | --- |
-| `S2` | [codex-resets.com](https://codex-resets.com) | Codex |
-| `S3` | [claude-resets.com](https://claude-resets.com) | Claude and Codex |
-| `S11` | [gemini-resets.com](https://gemini-resets.com) | Gemini |
-| `S12` | [grok.si-resets.com](https://grok.si-resets.com) | Grok |
-| `S13` | [kimi-resets.com](https://kimi-resets.com) | Kimi |
-| `S14` | [glm-resets.com](https://glm-resets.com) | GLM |
-| `S15` | [qwen-resets.com](https://qwen-resets.com) | Qwen |
-| `S16` | [musecode-resets.com](https://musecode-resets.com) | Muse Code |
-
-In the reset export, `S3` identifies the records licensed under CC BY 4.0 by claude-resets.com.
+`author` and `date_only` are exported when supplied by the endpoint.
 
 ## limits (columns)
 
@@ -74,4 +56,4 @@ In the reset export, `S3` identifies the records licensed under CC BY 4.0 by cla
 
 ## Citing
 
-Use the credit line in the main [README](../README.md#open-data) or in [ATTRIBUTION.md](../ATTRIBUTION.md). Headroom's own contributions are licensed under CC BY 4.0. Source-supplied values, including `scope` and source dates and times in `at`, retain their sources' terms. These include CC BY 4.0 from claude-resets.com for its records. See [LICENSE-DATA](../LICENSE-DATA).
+Use the credit line in the main [README](../README.md#open-data) or in [ATTRIBUTION.md](../ATTRIBUTION.md). Headroom's own contributions are licensed under CC BY 4.0. Source-supplied values, including `scope` and source dates and times in `at`, retain their sources' terms. See [LICENSE-DATA](../LICENSE-DATA).

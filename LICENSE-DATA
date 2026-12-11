@@ -17,20 +17,12 @@ data/models.json and data/metadata.json.
    Credit: "Headroom (https://headroomai.dev)". The credit line to copy is in
    README.md.
 
-2. Records from claude-resets.com are licensed CC BY 4.0 by claude-resets.com
-   (https://creativecommons.org/licenses/by/4.0/). Credit claude-resets.com when
-   you reuse them. Headroom has filtered and merged them with other sources.
-
-3. Records from the other trackers (claude-reset.com, codex-resets.com,
-   gemini-resets.com, agyresets.com and the SI Resets trackers
-   grok.si-resets.com, kimi-resets.com, glm-resets.com, qwen-resets.com,
-   musecode-resets.com) and from vendor posts and pages keep their sources'
-   terms. Source-supplied fields include scope and source dates and times
-   (at), including when lightly edited or converted to UTC. Source material
-   represented by url, notes_url, author and source, and source-supplied
-   product names and model names and identifiers, also keeps its source's
-   terms. For material from claude-resets.com, see section 2. Headroom grants
-   no licence on behalf of any source.
+2. Records from vendor posts and pages keep their sources' terms. Source-supplied
+   fields include scope and source dates and times (at), including when lightly
+   edited or converted to UTC. Source material represented by url, notes_url and
+   author, and source-supplied product names and model names and identifiers,
+   also keeps its source's terms. Headroom grants no licence on behalf of any
+   source.
 
 Headroom makes no claim on the underlying facts (that a reset or limit change
 happened, when, for which product).

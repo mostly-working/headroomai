@@ -1,90 +1,140 @@
 # Headroom
 
-Headroom tells you when AI usage limits reset. It is a Telegram bot that pushes confirmed resets, permanent limit changes and new models for AI coding tools to a chat or group. The website shows the same data and offers it as a free read-only JSON API, Atom and RSS feeds, and Shields.io badges. This repository is the public side of the project: documentation, the open data export and the script that builds it. The bot and website source code are not published here.
+A dashboard for the AI coding subscriptions you use. See when usage limits might reset, compare what each subscription includes, and follow plan changes and model releases across eight providers.
 
-- Website: <https://headroomai.dev>
-- Telegram bot: <https://t.me/headroomaibot>
-- Telegram channel: <https://t.me/headroomai>
-- API docs: <https://headroomai.dev/developers> (and [docs/api.md](docs/api.md))
-- About and method: <https://headroomai.dev/about>
-- Privacy: <https://headroomai.dev/privacy>
+[Open Headroom](https://headroomai.dev/) · [Compare plans](#compare-ai-coding-plans) · [Browse benchmarks](#ai-model-benchmarks) · [Connect alerts and feeds](#connect-alerts-and-feeds) · [Use the API](#use-the-data)
 
-## Vendors covered
+<a href="https://headroomai.dev/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/img/tour-mobile.png">
+    <img src="docs/img/tour-home.png" alt="Headroom homepage with recent resets, a provider picker and the complete first row of Claude and Codex cards.">
+  </picture>
+</a>
 
-Reset data comes from independent public trackers; Headroom filters and merges their records, credits the trackers, and links to their sites. Please keep that credit if you republish the numbers (see [ATTRIBUTION.md](ATTRIBUTION.md)).
+Dashboard captured December 10, 2026. Pick your providers to see their last announced reset, next-reset estimate and reset history.
 
-| Vendor | Maker | Tracked | Source trackers |
-| --- | --- | --- | --- |
-| Claude | Anthropic | resets, limit changes, models, news, releases | [claude-resets.com](https://claude-resets.com), [claude-reset.com](https://claude-reset.com) |
-| Codex | OpenAI | resets, limit changes, models, news, releases | [codex-resets.com](https://codex-resets.com), [claude-resets.com](https://claude-resets.com) |
-| Gemini | Google | resets, limit changes, models | [gemini-resets.com](https://gemini-resets.com), [agyresets.com](https://agyresets.com) |
-| Grok | xAI | resets, limit changes, models | [grok.si-resets.com](https://grok.si-resets.com) |
-| Kimi | Moonshot AI | resets, limit changes | [kimi-resets.com](https://kimi-resets.com) |
-| GLM | Z.ai | resets, limit changes, models | [glm-resets.com](https://glm-resets.com) |
-| Qwen | Alibaba | resets, limit changes, models | [qwen-resets.com](https://qwen-resets.com) |
-| Muse Code | Meta | resets, limit changes, models | [musecode-resets.com](https://musecode-resets.com) |
+## When might Claude or Codex limits reset?
 
-Data from [SI Resets](https://si-resets.com). News and releases come from OpenAI news, Anthropic release notes and GitHub releases; new models from the Google AI Studio changelog, the xAI and Z.ai release notes, and the Alibaba Cloud Model Studio and Meta model pages.
+Headroom’s AI usage-limit reset tracker covers extra resets announced by providers. These restore part or all of a usage allowance outside the plan’s usual cycle. On the [Claude reset dashboard](https://headroomai.dev/claude) and [Codex reset dashboard](https://headroomai.dev/codex), you can see the chance of another reset within **7 or 30 days** and a rough date estimated from past resets.
 
-Only resets confirmed by a vendor announcement count. Unverified or held records, duplicate twins of the same event and scheduled (future) announcements are excluded. Method: <https://headroomai.dev/about>.
+[![Claude dashboard close-up showing the last reset date, next-reset probabilities, Headroom and the usual gap between resets](docs/img/tour-forecast.png)](https://headroomai.dev/claude)
+
+In this example Claude was at **36% within 7 days** and **85% within 30 days**. The **Headroom** figure answers a separate question. It estimates the extra usage past resets added for someone who reached the limit before each reset. Open a marked day on the live page to see the announcement and who it applied to. A **banked reset** is available to redeem later. Your provider account shows your remaining quota.
+
+## Track AI plan and usage-limit changes
+
+[Limit changes](https://headroomai.dev/limits) puts upcoming changes beside the dated history. See when a price increase takes effect, when a provider raises a usage limit or when purchased credits start expiring. Select your providers and open a row for its source.
+
+[![Limit changes with a scheduled Gemini API price change and recent Gemini and Claude changes](docs/img/tour-limits.png)](https://headroomai.dev/limits)
+
+[Activity](https://headroomai.dev/activity) brings those changes together with [resets](https://headroomai.dev/resets) and [model news and releases](https://headroomai.dev/news).
+
+## Compare AI coding plans
+
+Open the [AI coding plan comparison](https://headroomai.dev/compare?c=claude,codex,gemini) and choose up to three providers. See plan prices, published usage windows, recent limit changes and reset estimates side by side. Share the URL to share the selection. For a closer look, open [Claude vs. Codex plans and limits](https://headroomai.dev/compare/claude-vs-codex).
+
+[![Claude, Codex and Gemini compared side by side on plan pricing, usage windows, resets and limit changes](docs/img/tour-compare.png)](https://headroomai.dev/compare?c=claude,codex,gemini)
+
+### Find a plan within your budget
+
+On [Plans and prices](https://headroomai.dev/compare/plans#ladder), pick a monthly budget and optionally require a coding agent. In the example, **Up to $25** with the agent toggle returns **15 plans**. The table also tells you which plans publish a numerical allowance.
+
+[![Plan finder with Up to $25 and Includes the coding agent selected](docs/img/tour-plans.png)](https://headroomai.dev/compare/plans#ladder)
+
+Explore individual options in the [Claude plans](https://headroomai.dev/claude/plans) and [Codex plans](https://headroomai.dev/codex/plans) breakdowns, or open [Tools](https://headroomai.dev/tools) for the full set of comparisons.
+
+## AI model benchmarks
+
+In the [benchmark comparison](https://headroomai.dev/tools/benchmarks#scores), choose a score column to rank models for the work you care about. The screenshot shows **LiveBench Coding sorted highest first**. GPT-6.2 Astra scored 91.9 and Gemini 4 Carbon scored 91.0 in this snapshot. Sort by agentic work, reasoning or web development for a different ranking.
+
+[![AI model benchmarks ranked from highest to lowest LiveBench Coding score](docs/img/tour-benchmarks.png)](https://headroomai.dev/tools/benchmarks#scores)
+
+Scores are sourced from LiveBench, Epoch AI and LMArena. The page links the datasets and explains what each benchmark measures.
+
+## API pricing and cost calculator
+
+The [API pricing calculator](https://headroomai.dev/compare/models#models) lets you filter by provider and model name, compare context windows and token prices, and enter monthly input and output volumes. In this example, Gemini Flash models are filtered under a workload of **50 million input and 10 million output tokens**. The estimate uses the published API prices.
+
+[![API price calculator filtered to Gemini Flash with a monthly cost column](docs/img/tour-calculator.png)](https://headroomai.dev/compare/models#models)
+
+## Headroom on your phone
+
+The [mobile dashboard](https://headroomai.dev/) has a fixed bottom bar for Home, Providers, Activity, Tools and Connect. Tap the provider filter to choose the tools you use. Then switch to Activity to see what changed for those providers.
+
+<table>
+  <tr>
+    <th scope="col">Choose your providers</th>
+    <th scope="col">Follow them in Activity</th>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://headroomai.dev/"><img src="docs/img/tour-mobile-filter.png" width="290" alt="Mobile provider picker with Claude and Gemini selected"></a></td>
+    <td valign="top"><a href="https://headroomai.dev/activity?v=claude,gemini"><img src="docs/img/tour-mobile-activity.png" width="290" alt="Activity for Claude and Gemini with the persistent bottom navigation"></a></td>
+  </tr>
+</table>
+
+## Connect alerts and feeds
+
+### Telegram reset alerts
+
+Open [@headroomaibot](https://t.me/headroomaibot) for alerts in a direct message or group. Pick providers and choose which updates you want, including resets, changes to limits and new models. The example below is an actual banked-reset alert from the [public Headroom channel](https://t.me/headroomai/128), with the original announcement linked.
+
+[![Public Telegram alert for a Codex banked reset, with its scope and source](docs/img/tour-telegram.png)](https://t.me/headroomai/128)
+
+### RSS, Atom and team chat
+
+Use [Connect](https://headroomai.dev/connect#feeds) to choose all events, a single provider or a topic such as resets, limit changes or model news. Switch between Atom and RSS, preview recent entries and copy the URL. Connect includes setup recipes for Slack, Teams, Discord, Matrix, Zapier, n8n, IFTTT and Home Assistant.
+
+[![Feed builder with Claude and Atom selected, a copyable URL and recent feed entries](docs/img/tour-feeds.png)](https://headroomai.dev/connect#feeds)
+
+Use the [Claude Atom feed](https://headroomai.dev/feeds/claude.atom) in a reader or subscribe to it from Slack with its RSS app. The [reset RSS feed](https://headroomai.dev/feeds/resets.rss) covers resets across providers. For a small status display, add a [Shields.io reset badge](docs/badges.md).
 
 ## Use the data
 
-No key, no sign-up, GET and HEAD only, CORS enabled. Poll no more often than every 5 minutes and send `If-None-Match` with the last `ETag`.
+The read-only [AI usage-limits API](https://headroomai.dev/connect#api) works without an API key. The snapshot assembles the data behind the homepage in a single response. Separate endpoints let you pull current status, reset history, limit changes or recent model and release news for your own dashboard or automation.
+
+| What you want | Endpoint |
+| --- | --- |
+| A dashboard snapshot | [`/api/v1/snapshot`](https://headroomai.dev/api/v1/snapshot) |
+| Eight providers and their supported event categories | [`/api/v1/vendors`](https://headroomai.dev/api/v1/vendors) |
+| Latest and recent resets, timing statistics and freshness | [`/api/v1/status`](https://headroomai.dev/api/v1/status) |
+| Source-linked histories of resets and limit changes | [`/api/v1/resets`](https://headroomai.dev/api/v1/resets) · [`/api/v1/limits`](https://headroomai.dev/api/v1/limits) |
+| Model launches, releases and announcements | [`/api/v1/news`](https://headroomai.dev/api/v1/news) |
+
+This example fetches status and selects Claude in your script.
 
 ```sh
-# vendors, and the status of each: last reset, recent resets, stats, freshness
-curl -s https://headroomai.dev/api/v1/vendors
-curl -s https://headroomai.dev/api/v1/status
-
-# permanent limit changes and news, newest first
-curl -s https://headroomai.dev/api/v1/limits
-curl -s https://headroomai.dev/api/v1/news
-
-# full reset history, all vendors, newest first
-curl -s https://headroomai.dev/api/v1/resets
-
-# conditional request: HTTP 304 when nothing changed
-curl -si -H 'If-None-Match: "etag-from-last-response"' https://headroomai.dev/api/v1/status
+curl -fsS https://headroomai.dev/api/v1/status |
+  jq '.data[] | select(.vendor == "claude") |
+      {vendor, last_reset: (.last_reset | {at, class}), freshness: .freshness.state}'
 ```
 
-Feeds: [Atom](https://headroomai.dev/feeds/all.atom) and [RSS](https://headroomai.dev/feeds/all.rss) with resets, limit changes, models and announcements.
+The example returned these fields on December 10.
 
-Badges (Shields.io endpoint badges, one per vendor id: `claude`, `codex`, `gemini`, `grok`, `kimi`, `glm`, `qwen`, `musecode`):
-
-```markdown
-![Claude reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fclaude.json)
-![Codex reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fcodex.json)
-![Gemini reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fgemini.json)
-![Grok reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fgrok.json)
-![Kimi reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fkimi.json)
-![GLM reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fglm.json)
-![Qwen reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fqwen.json)
-![Muse Code reset](https://img.shields.io/endpoint?url=https%3A%2F%2Fheadroomai.dev%2Fbadge%2Fmusecode.json)
+```json
+{
+  "vendor": "claude",
+  "last_reset": {"at": "2026-11-10T21:59:58.000Z", "class": "banked"},
+  "freshness": "fresh"
+}
 ```
 
-Full reference: [docs/api.md](docs/api.md), [docs/badges.md](docs/badges.md).
+Status responses carry an `ETag`. Send it as `If-None-Match` on a later request to get HTTP `304` when the data is unchanged. Poll at most once every five minutes. The [API reference](docs/api.md) covers field shapes, caching, errors and versioning. [OpenAPI 3.1](https://headroomai.dev/api/v1/openapi.json) · [llms.txt](https://headroomai.dev/llms.txt)
 
-## Open data
+The repository contains the [public exports](data/), API and badge documentation and the export script. Download reset and limit-change histories in JSON or CSV, or recent model launches in JSON. Headroom covers Claude, Codex, Gemini, Grok, Kimi, GLM, Qwen and Muse Code.
 
-[`data/`](data/) holds snapshots of the public API as plain files: `resets.json` / `resets.csv`, `limits.json` / `limits.csv`, `models.json` and `metadata.json`. The files contain record IDs, vendor and date fields, and source links. Each dataset has its own columns. The texts of posts and announcements are not included: their authors own them, so follow the `url` to read a post. When `DATA_AUTOCOMMIT` is enabled, a GitHub Actions workflow refreshes the files daily at 06:17 UTC and commits data changes. Columns and limits are described in [data/README.md](data/README.md).
+## How to read the records
 
-```sh
-# all Claude resets, newest first
-python3 -c 'import json; print(*[r["at"] for r in json.load(open("data/resets.json"))["data"] if r["vendor"] == "claude"], sep="\n")'
-```
+Headroom counts announced resets, excludes duplicates and future scheduled events, and links each entry to its available source. The timestamp in `at` can reflect when an announcement was published. [Method](https://headroomai.dev/about) · [Glossary](https://headroomai.dev/glossary) · [Data dictionary](data/README.md)
 
-Headroom's own contributions are licensed under CC BY 4.0. Source-supplied values, including `scope` and source dates and times in `at`, retain their sources' terms. These include CC BY 4.0 from claude-resets.com for its records. See [LICENSE-DATA](LICENSE-DATA). The code in `scripts/` and `.github/` is licensed under MIT. See [LICENSE-CODE](LICENSE-CODE).
+### Open data
 
-Credit line to copy:
+Headroom’s own contributions to the data are licensed under [CC BY 4.0](LICENSE-DATA). Source-supplied material retains its sources’ terms. Code in `scripts/` and `.github/` is licensed under [MIT](LICENSE-CODE). Use this credit when reusing the data:
 
 ```text
-Compiled by Headroom (https://headroomai.dev) from the public trackers listed at https://headroomai.dev/about and official vendor posts. Includes data from claude-resets.com, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), filtered and merged by Headroom. Data from SI Resets (https://si-resets.com). Data from Claude Code Resets (https://claude-reset.com).
+Compiled by Headroom (https://headroomai.dev) from public announcements and other linked sources.
 ```
 
-## Feedback
-
-Open an [issue](../../issues) for a wrong date, a missing reset, or a vendor you would like added. For data corrections, include a link to the official post. See [CONTRIBUTING.md](CONTRIBUTING.md).
+For corrections, [open an issue](https://github.com/mostly-working/headroomai/issues) with the record and its source. [Contributing](CONTRIBUTING.md) · [Privacy](https://headroomai.dev/privacy)
 
 ## Not affiliated
 

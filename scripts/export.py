@@ -29,7 +29,7 @@ UA = "headroomai-export/1"
 
 # Whitelists. No free-text column (text, summary, body, quote) may ever be added here: post texts belong to their
 # authors and are outside the data licence.
-RESET_COLS = ["id", "vendor", "at", "class", "scope", "url", "author", "source", "date_only"]
+RESET_COLS = ["id", "vendor", "at", "class", "scope", "url", "author", "date_only"]
 LIMIT_COLS = ["id", "vendor", "at", "url", "author", "date_only"]
 MODEL_COLS = ["id", "vendor", "at", "title", "url", "product", "version", "model_id", "notes_url",
               "date_only", "no_date"]
@@ -38,11 +38,10 @@ assert not FREE_TEXT & set(RESET_COLS + LIMIT_COLS + MODEL_COLS)
 # Headroom's own model title is "<model name> is out" (newsTitle in the site); any other title is a vendor headline.
 OWN_TITLE_SUFFIX = " is out"
 
-LICENSE = ("CC BY 4.0 for Headroom's own contributions; claude-resets.com records CC BY 4.0 from "
-           "claude-resets.com; other records keep their sources' terms. See LICENSE-DATA.")
+LICENSE = "CC BY 4.0 for Headroom's own contributions; other records keep their sources' terms. See LICENSE-DATA."
 LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
-NOTICE = ("Post and announcement texts are not included; their authors own them. Each row links to the original "
-          "post in `url`. `attribution` is copied from the API; the credit line to copy is in README.md.")
+NOTICE = ("Post and announcement texts are omitted. When present, `url` links to the available source. "
+          "The API supplies `attribution`. See README.md for the reuse credit line.")
 URL_COLS = {"url", "notes_url"}
 
 
