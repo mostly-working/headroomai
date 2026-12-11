@@ -11,7 +11,7 @@ A dashboard for the AI coding subscriptions you use. See when usage limits might
   </picture>
 </a>
 
-Dashboard captured December 10, 2026. Pick your providers to see their last announced reset, next-reset estimate and reset history.
+Screenshots and examples captured December 10, 2026 (Pacific time). Pick your providers to see their last announced reset, next-reset estimate and reset history.
 
 ## When might Claude or Codex limits reset?
 
@@ -19,7 +19,7 @@ Headroom’s AI usage-limit reset tracker covers extra resets announced by provi
 
 [![Claude dashboard close-up showing the last reset date, next-reset probabilities, Headroom and the usual gap between resets](docs/img/tour-forecast.png)](https://headroomai.dev/claude)
 
-In this example Claude was at **36% within 7 days** and **85% within 30 days**. The **Headroom** figure answers a separate question. It estimates the extra usage past resets added for someone who reached the limit before each reset. Open a marked day on the live page to see the announcement and who it applied to. A **banked reset** is available to redeem later. Your provider account shows your remaining quota.
+In the December 10 capture, Claude was at **36% within 7 days** and **85% within 30 days**. The **Headroom** figure answers a separate question. It estimates the extra usage past resets added for someone who reached the limit before each reset. Open a marked day on the live page to see the announcement and who it applied to. A **banked reset** can be redeemed during the provider’s stated window. Your provider account shows your remaining quota.
 
 ## Track AI plan and usage-limit changes
 
@@ -37,7 +37,7 @@ Open the [AI coding plan comparison](https://headroomai.dev/compare?c=claude,cod
 
 ### Find a plan within your budget
 
-On [Plans and prices](https://headroomai.dev/compare/plans#ladder), pick a monthly budget and optionally require a coding agent. In the example, **Up to $25** with the agent toggle returns **15 plans**. The table also tells you which plans publish a numerical allowance.
+On [Plans and prices](https://headroomai.dev/compare/plans#ladder), pick a monthly budget and optionally require a coding agent. In the December 10 example, **Up to $25** with the agent toggle returned **15 plans**. The table also tells you which plans publish a numerical allowance.
 
 [![Plan finder with Up to $25 and Includes the coding agent selected](docs/img/tour-plans.png)](https://headroomai.dev/compare/plans#ladder)
 
@@ -45,21 +45,21 @@ Explore individual options in the [Claude plans](https://headroomai.dev/claude/p
 
 ## AI model benchmarks
 
-In the [benchmark comparison](https://headroomai.dev/tools/benchmarks#scores), choose a score column to rank models for the work you care about. The screenshot shows **LiveBench Coding sorted highest first**. GPT-6.2 Astra scored 91.9 and Gemini 4 Carbon scored 91.0 in this snapshot. Sort by agentic work, reasoning or web development for a different ranking.
+In the [benchmark comparison](https://headroomai.dev/tools/benchmarks#scores), choose a score column to rank models for the work you care about. The screenshot shows **LiveBench Coding sorted highest first**. In the scores retrieved December 8, GPT-6.2 Astra scored 91.9 and Gemini 4 Carbon scored 91.0. Sort by agentic work, reasoning or web development for a different ranking.
 
 [![AI model benchmarks ranked from highest to lowest LiveBench Coding score](docs/img/tour-benchmarks.png)](https://headroomai.dev/tools/benchmarks#scores)
 
-Scores are sourced from LiveBench, Epoch AI and LMArena. The page links the datasets and explains what each benchmark measures.
+Benchmark sources are [LiveBench](https://livebench.ai/), [Epoch AI’s Capabilities & Benchmarking data](https://epoch.ai/benchmarks/about) and [LMArena’s leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Headroom matches model names across sources and rounds displayed values where applicable. See the [dataset versions and credits](https://headroomai.dev/tools/benchmarks#sources).
 
 ## API pricing and cost calculator
 
-The [API pricing calculator](https://headroomai.dev/compare/models#models) lets you filter by provider and model name, compare context windows and token prices, and enter monthly input and output volumes. In this example, Gemini Flash models are filtered under a workload of **50 million input and 10 million output tokens**. The estimate uses the published API prices.
+The [API pricing calculator](https://headroomai.dev/compare/models#models) lets you filter by provider and model name, compare context windows and token prices, and enter monthly input and output volumes. In this example, Gemini Flash models are filtered under a workload of **50 million input and 10 million output tokens**. The example uses API prices checked December 1. The [Gemini change log](https://headroomai.dev/limits?v=gemini) lists a scheduled Flash API price increase for January 1, 2027.
 
 [![API price calculator filtered to Gemini Flash with a monthly cost column](docs/img/tour-calculator.png)](https://headroomai.dev/compare/models#models)
 
 ## Headroom on your phone
 
-The [mobile dashboard](https://headroomai.dev/) has a fixed bottom bar for Home, Providers, Activity, Tools and Connect. Tap the provider filter to choose the tools you use. Then switch to Activity to see what changed for those providers.
+Open the [mobile dashboard](https://headroomai.dev/) in your phone’s browser. Its fixed bottom bar has tabs for Home, Providers, Activity, Tools and Connect. Tap the provider filter to choose the tools you use. Then switch to Activity to see what changed for those providers.
 
 <table>
   <tr>
@@ -100,7 +100,7 @@ The read-only [AI usage-limits API](https://headroomai.dev/connect#api) works wi
 | Source-linked histories of resets and limit changes | [`/api/v1/resets`](https://headroomai.dev/api/v1/resets) · [`/api/v1/limits`](https://headroomai.dev/api/v1/limits) |
 | Model launches, releases and announcements | [`/api/v1/news`](https://headroomai.dev/api/v1/news) |
 
-This example fetches status and selects Claude in your script.
+This example uses curl and jq to fetch status and select Claude.
 
 ```sh
 curl -fsS https://headroomai.dev/api/v1/status |
@@ -108,7 +108,7 @@ curl -fsS https://headroomai.dev/api/v1/status |
       {vendor, last_reset: (.last_reset | {at, class}), freshness: .freshness.state}'
 ```
 
-The example returned these fields on December 10.
+The example returned these fields on December 10, Pacific time.
 
 ```json
 {
